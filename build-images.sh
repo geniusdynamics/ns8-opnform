@@ -50,7 +50,7 @@ buildah config --entrypoint=/ \
 	--label="org.nethserver.tcp-ports-demand=2" \
 	--label="org.nethserver.rootfull=0" \
     --label="org.nethserver.min-core=3.0.0" \
-	--label="org.nethserver.images=docker.io/postgres:18.7-alpine3.24 docker.io/jhumanj/opnform-client:2.8.8 docker.io/jhumanj/opnform-api:2.8.4 docker.io/redis:8.12.2  docker.io/nginx:1.31.11" \
+	--label="org.nethserver.images=docker.io/postgres:18.7-alpine3.24 docker.io/jhumanj/opnform-client:2.8.8 docker.io/jhumanj/opnform-api:2.8.8 docker.io/redis:8.12.2  docker.io/nginx:1.31.11" \
 	"${container}"
 # Commit the image
 buildah commit "${container}" "${repobase}/${reponame}"
